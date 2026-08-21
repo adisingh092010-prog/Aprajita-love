@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>मेरी अपराजिता ❤️</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+    margin:0;
+    overflow:hidden;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:"Noto Sans Devanagari",sans-serif;
+    background:linear-gradient(135deg,#ff4d6d,#ff8fab,#ffd6e0);
+    position:relative;
+}
+
+/* Floating Hearts */
+.heart{
+    position:absolute;
+    font-size:22px;
+    color:white;
+    animation:float 6s linear infinite;
+    opacity:.8;
+}
+@keyframes float{
+    0%{transform:translateY(100vh) scale(.5);}
+    100%{transform:translateY(-120vh) scale(1.5);}
+}
+
+/* Glass Card */
+.container{
+    text-align:center;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(12px);
+    padding:35px;
+    border-radius:30px;
+    color:white;
+    box-shadow:0 0 35px rgba(255,255,255,.4);
+    z-index:2;
+}
+
+h1{
+    font-size:2.2rem;
+    text-shadow:0 0 15px white;
+}
+p{
+    margin:15px 0 25px;
+    font-size:18px;
+}
+
+button{
+    padding:14px 28px;
+    border:none;
+    border-radius:40px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+#yes{
+    background:white;
+    color:#ff2d55;
+    margin-right:10px;
+}
+
+#no{
+    position:absolute;
+    background:#222;
+    color:white;
+}
+
+#love{
+    display:none;
+    text-align:center;
+    color:white;
+    z-index:5;
+}
+#love h2{
+    font-size:3
